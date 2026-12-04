@@ -1,0 +1,10 @@
+{
+    "compilerOtions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ]
+        }
+    }
+}
